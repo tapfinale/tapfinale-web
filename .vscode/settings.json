@@ -1,0 +1,5 @@
+{
+  "css.validate": false,
+  "tailwindCSS.classAttributes": ["class", "className"],
+  "tailwindCSS.experimental.configFile": "tailwind.config.ts"
+}
